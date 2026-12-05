@@ -6,4 +6,4 @@ Building open-core post-quantum migration tooling and constrained CNSA 2.0 attes
 - **[`ace-harness` Live Docs & Benchmarks](https://sirwonka.github.io/ace-harness/)** — Verified wire measurements (`4,636 B` `ML-DSA-65` JWT, `9,181 B` hybrid JWT vs `8 KB` proxies, and stateless `705 B` CNSA 2.0 single-MTU CBOR proof).
 - **`Q-tangle` (Commercial OEM Container)** — Private self-hosted CNSA 2.0 edge telemetry & offline Edge SDK delivering `699–705 B` per-frame audit receipts for UAV/drone and energy/carbon dMRV fleets.
 
-**1-Week PQC Readiness Audit:** Facing a 2027 PQC deadline? Run `ace pqc-probe` free or open an audit issue at [`sirwonka/ace-harness`](https://github.com/sirwonka/ace-harness/issues).
+**1-Week PQC Readiness Audit & `Q-tangle` OEM:** Facing a 2027 PQC deadline? Run `ace pqc-probe` free or email [`sirwonka.dev@gmail.com`](mailto:sirwonka.dev@gmail.com?subject=1-Week%20PQC%20Readiness%20Audit%20Inquiry) for a fixed-fee audit or OEM license.
