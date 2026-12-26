@@ -9,3 +9,7 @@ Building open-core post-quantum migration tooling and constrained CNSA 2.0 attes
 - **[`pingpong-gate`](https://github.com/sirwonka/pingpong-gate)** (`Apache-2.0`, `v0.4.1` · PyPI `pingpong-gate`) — Zero-dependency local 5-turn adversarial Git diff & design review gate (`llama.cpp` / Ollama / vLLM) with epistemic presheaf DPLL ledger, No-Resurrection Ratchet, `[E## | OLD/NEW file:line]` polarity guards, two-pass isolated worktree `pytest`, 5-rule SARIF 2.1.0, SQLite history & 7-tool annotated `stdio` MCP server (`pingpong-gate --mcp`). [Live docs](https://sirwonka.github.io/pingpong-gate/)
 
 **1-Week PQC Readiness Audit & `Q-tangle` OEM:** Facing a 2027 PQC deadline? Run `ace pqc-probe` free or email [`sirwonka.dev@gmail.com`](mailto:sirwonka.dev@gmail.com?subject=1-Week%20PQC%20Readiness%20Audit%20Inquiry) for a fixed-fee audit or OEM license.
+
+### Sirwonka Arcade
+
+**[Play GTA Dash](https://sirwonka.github.io/gta-dash/)** — A free 3D rhythm racer built with Three.js. Dodge patrols and chase a perfect run across five synthwave highways. [Gameplay clip](https://sirwonka.github.io/gta-dash/preview.mp4) · [Source](https://github.com/sirwonka/gta-dash)
